@@ -1,0 +1,11 @@
+
+สถานที่ตั้งโรงเรียนสังกัดกรุงเทพมหานคร ปีการศึกษา 2566
+
+https://data.go.th/dataset/addressschoolbma
+
+คอมพิวเตอร์เพื่อการเรียนการสอนที่จัดสรรให้โรงเรียนสังกัดกรุงเทพมหานคร ปีการศึกษา 2566
+
+https://data.go.th/dataset/https-bemis-bangkok-go-th-opendataapi-opendataapidetail-id-26
+
+ข้อมูลจำนวนนักเรียนสังกัดกรุงเทพมหานครจำแนกตามระดับชั้นรายสำนักงานเขต ปีการศึกษา 2566
+https://data.go.th/dataset/dept_edu
